@@ -1,0 +1,6 @@
+{
+  "name": "簡記帳 — 個人記帳 PWA",
+  "description": "支援離線儲存、快速記帳、分類管理、收支圖表統計與 JSON/CSV 備份還原的現代個人記帳 PWA。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
